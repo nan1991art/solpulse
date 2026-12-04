@@ -95,4 +95,3 @@ npm start
 ## Attribution
 
 Data by [Coingecko API](https://www.coingecko.com/en/api). Built for the Superteam × CoinGecko Long Tail Hackathon (Dec 1–15, 2026).
-
